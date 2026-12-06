@@ -82,7 +82,7 @@ Digite no console (tecla `` ` ``):
 | `qwbrktx` | Entra no servidor #1 de KTX do QW Brazil |
 | `qwbrktx2` | Entra no servidor #2 de KTX do QW Brazil (dedicado para treino) |
 | `qwbrtd2` | Entra no servidor de Total Destruction do QW Brazil |
-
+| `qwbrffa` | Entra no servidor de FFA do QW Brazil |
 > O KTX fica em uma pasta separada e **não é carregado automaticamente**, já que a maioria das pessoas joga em servidores. Se quiser jogar com bots, digite `ktx` no console **antes de carregar um mapa ou entrar em um servidor**. Com um mapa já carregado, o comando não consegue trocar para o mod.
 
 ## Autor

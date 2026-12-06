@@ -82,6 +82,7 @@ Type in the console (`` ` `` key):
 | `qwbrktx` | Connect to QW Brazil KTX server #1 |
 | `qwbrktx2` | Connect to QW Brazil KTX server #2 (dedicated to practice) |
 | `qwbrtd2` | Connect to the QW Brazil Total Destruction server |
+| `qwbrffa` | Connect to the QW Brazil FFA server |
 
 > KTX lives in a separate folder and is **not loaded automatically**, since most people play on servers. To play against bots, type `ktx` in the console **before loading a map or joining a server**. Once a map is loaded, the command can't switch to the mod.
 
