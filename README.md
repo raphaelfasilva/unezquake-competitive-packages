@@ -25,6 +25,10 @@ As skins fullbright pintam cada jogador com uma cor sólida e brilhante, que nã
 | `ezquake_linux_x86_64.AppImage` | unezQuake (fork do ezQuake usado no competitivo) para **Linux** |
 | `ezquake_original_linux_x86_64.AppImage` | ezQuake original para **Linux** |
 
+Os binários são compilados automaticamente pelo **[qw-builder](https://github.com/raphaelfasilva/qw-builder)** e copiados das releases dele para este repositório. Este pacote é atualizado manualmente de vez em quando, então os binários daqui podem não ser os mais recentes.
+
+> 💡 **Não consegue entrar em algum servidor?** Pode ser que o servidor exija uma versão mais nova do cliente. Baixe o binário mais recente nas [releases do qw-builder](https://github.com/raphaelfasilva/qw-builder/releases) e substitua o arquivo de mesmo nome na pasta do pacote.
+
 ## Instalação
 
 > ⚠️ O arquivo `pak1.pak` **não está incluído**, pois faz parte da versão paga do Quake. Copie o `pak1.pak` da sua cópia do Quake (Steam, GOG etc.) para a pasta `id1` do pacote.
@@ -37,13 +41,9 @@ As skins fullbright pintam cada jogador com uma cor sólida e brilhante, que nã
 
 ### Linux (Ubuntu 22.04 ou superior)
 
-1. Instale a dependência necessária para rodar AppImage:
+1. Instale o FUSE 3, necessário para rodar o AppImage. Os binários são gerados com FUSE 3, então o mesmo comando vale para todas as versões do Ubuntu:
    ```bash
-   sudo apt install libfuse2
-   ```
-   No Ubuntu 24.04 ou mais novo, o pacote se chama `libfuse2t64`:
-   ```bash
-   sudo apt install libfuse2t64
+   sudo apt install fuse3
    ```
 2. Baixe e extraia o pacote que preferir.
 3. Copie o `pak1.pak` para a pasta `id1`.
@@ -82,7 +82,7 @@ Digite no console (tecla `` ` ``):
 | `qwbrktx` | Entra no servidor #1 de KTX do QW Brazil |
 | `qwbrktx2` | Entra no servidor #2 de KTX do QW Brazil (dedicado para treino) |
 | `qwbrtd2` | Entra no servidor de Total Destruction do QW Brazil |
-| `qwbrffa` | Entra no servidor de FFA do QW Brazil |
+
 > O KTX fica em uma pasta separada e **não é carregado automaticamente**, já que a maioria das pessoas joga em servidores. Se quiser jogar com bots, digite `ktx` no console **antes de carregar um mapa ou entrar em um servidor**. Com um mapa já carregado, o comando não consegue trocar para o mod.
 
 ## Autor

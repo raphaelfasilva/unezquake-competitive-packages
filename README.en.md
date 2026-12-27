@@ -25,6 +25,10 @@ Fullbright skins paint each player in a solid, bright color that doesn't get dar
 | `ezquake_linux_x86_64.AppImage` | unezQuake (competitive ezQuake fork) for **Linux** |
 | `ezquake_original_linux_x86_64.AppImage` | Original ezQuake for **Linux** |
 
+The binaries are built automatically by **[qw-builder](https://github.com/raphaelfasilva/qw-builder)** and copied from its releases into this repository. This package is updated by hand from time to time, so the binaries here may not be the latest ones.
+
+> 💡 **Can't join a server?** The server may require a newer client. Download the latest binary from the [qw-builder releases](https://github.com/raphaelfasilva/qw-builder/releases) and replace the file with the same name in the package folder.
+
 ## Installation
 
 > ⚠️ `pak1.pak` is **not included**, since it is part of the commercial version of Quake. Copy `pak1.pak` from your own copy of Quake (Steam, GOG, etc.) into the package's `id1` folder.
@@ -37,13 +41,9 @@ Fullbright skins paint each player in a solid, bright color that doesn't get dar
 
 ### Linux (Ubuntu 22.04 or newer)
 
-1. Install the dependency required to run AppImages:
+1. Install FUSE 3, required to run the AppImage. The binaries are built with FUSE 3, so the same command works on every Ubuntu version:
    ```bash
-   sudo apt install libfuse2
-   ```
-   On Ubuntu 24.04 or newer, the package is called `libfuse2t64`:
-   ```bash
-   sudo apt install libfuse2t64
+   sudo apt install fuse3
    ```
 2. Download and extract the package you prefer.
 3. Copy `pak1.pak` into the `id1` folder.
@@ -82,7 +82,6 @@ Type in the console (`` ` `` key):
 | `qwbrktx` | Connect to QW Brazil KTX server #1 |
 | `qwbrktx2` | Connect to QW Brazil KTX server #2 (dedicated to practice) |
 | `qwbrtd2` | Connect to the QW Brazil Total Destruction server |
-| `qwbrffa` | Connect to the QW Brazil FFA server |
 
 > KTX lives in a separate folder and is **not loaded automatically**, since most people play on servers. To play against bots, type `ktx` in the console **before loading a map or joining a server**. Once a map is loaded, the command can't switch to the mod.
 
